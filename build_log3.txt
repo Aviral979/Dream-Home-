@@ -1,0 +1,36 @@
+
+> dream_home@0.1.0 build
+> next build
+
+▲ Next.js 16.2.0 (Turbopack)
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./app/tools/map/page.tsx:4:1
+Module not found: Can't resolve 'react-map-gl'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m'react'[0m
+[31m[1m>[0m [90m4 |[0m [36mimport[0m [33mMap[0m, { [33mMarker[0m, [33mPopup[0m } [36mfrom[0m [32m'react-map-gl'[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m [32m'mapbox-gl/dist/mapbox-gl.css'[0m [90m// Import mapbox CSS[0m
+  [90m6 |[0m [36mimport[0m { motion } [36mfrom[0m [32m'framer-motion'[0m
+  [90m7 |[0m [36mimport[0m { [33mMapPin[0m, [33mX[0m } [36mfrom[0m [32m'lucide-react'[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/tools/map/page.tsx [Client Component Browser]
+    ./app/tools/map/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/tools/map/page.tsx [Client Component SSR]
+    ./app/tools/map/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./app/tools/map/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)

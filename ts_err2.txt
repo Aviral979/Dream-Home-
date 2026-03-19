@@ -1,0 +1,3 @@
+app/tools/map/page.tsx(4,36): error TS2307: Cannot find module 'react-map-gl' or its corresponding type declarations.
+app/tools/map/page.tsx(44,23): error TS7006: Parameter 'e' implicitly has an 'any' type.
+app/tools/map/page.tsx(55,26): error TS7006: Parameter 'e' implicitly has an 'any' type.
